@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "description": "Institutional-grade auto-approval Snap for Skybot transactions.",
+  "proposedName": "GHOST_SIGNER",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/justin/ghost-signer.git"
+  },
+  "source": {
+    "shasum": "pa/VvIfshv6Xv6v6v6v6v6v6v6v6v6v6v6v6v6v6v6v=",
+    "location": {
+      "npm": {
+        "filePath": "dist/bundle.js",
+        "iconPath": "images/icon.svg",
+        "packageName": "ghost-signer",
+        "registry": "https://registry.npmjs.org/"
+      }
+    }
+  },
+  "initialPermissions": {
+    "snap_dialog": {},
+    "snap_manageAccounts": {},
+    "endowment:rpc": {
+      "dapps": true,
+      "snaps": true
+    },
+    "endowment:network-access": {}
+  },
+  "manifestVersion": "0.1"
+}
